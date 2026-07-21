@@ -1,0 +1,58 @@
+﻿
+> rahul-kashyap-portfolio@1.0.0 build
+> next build
+
+node.exe :  ΓÜá Warning: Next.js inferred your workspace root, but it may not 
+be correct.
+At line:1 char:1
++ & "C:\Program Files\nodejs/node.exe" "C:\Program Files\nodejs/node_mo ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: ( ΓÜá Warning: N...not be correct. 
+   :String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+ We detected multiple lockfiles and selected the directory of 
+C:\Users\pc\Desktop\New portfolio\package-lock.json as the root directory.
+ To silence this warning, set `outputFileTracingRoot` in your Next.js config, 
+or consider removing one of the lockfiles if it's not needed.
+   See 
+https://nextjs.org/docs/app/api-reference/config/next-config-js/output#caveats 
+for more information.
+ Detected additional lockfiles: 
+   * C:\Users\pc\Desktop\New portfolio\rahul-portfolio\package-lock.json
+
+   Γû▓ Next.js 15.5.19
+   - Environments: .env.local
+
+   Creating an optimized production build ...
+ Γ£ô Compiled successfully in 4.9s
+   Linting and checking validity of types ...
+   Collecting page data ...
+   Generating static pages (0/13) ...
+   Generating static pages (3/13) 
+   Generating static pages (6/13) 
+   Generating static pages (9/13) 
+ Γ£ô Generating static pages (13/13)
+   Finalizing page optimization ...
+   Collecting build traces ...
+
+Route (app)                                 Size  First Load JS
+Γöî Γùï /                                    6.13 kB         332 kB
+Γö£ Γùï /_not-found                            134 B         103 kB
+Γö£ Γùï /projects                            3.16 kB         176 kB
+Γö£ ΓùÅ /projects/[slug]                     4.06 kB         161 kB
+Γö£   Γö£ /projects/norda-skincare
+Γö£   Γö£ /projects/flow-dashboard
+Γö£   Γö£ /projects/craft-studio
+Γö£   Γöö [+3 more paths]
+Γö£ Γùï /robots.txt                            134 B         103 kB
+Γöö Γùï /sitemap.xml                           134 B         103 kB
++ First Load JS shared by all             103 kB
+  Γö£ chunks/255-4c4df90a11b3025b.js       46.4 kB
+  Γö£ chunks/4bd1b696-409494caf8c83275.js  54.2 kB
+  Γöö other shared chunks (total)             2 kB
+
+
+Γùï  (Static)  prerendered as static content
+ΓùÅ  (SSG)     prerendered as static HTML (uses generateStaticParams)
+
