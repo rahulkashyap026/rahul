@@ -2772,6 +2772,7 @@ color:#60a5fa;
 
 .dark .cert-card{
     box-shadow:none;
+    border:2px solid red;
 }
 
 .cert-card:hover{
@@ -2900,7 +2901,7 @@ color:#60a5fa;
    BUTTON
 ====================================================== */
 
-.cert-btn{
+/* .cert-btn{
     display:inline-flex;
     align-items:center;
     justify-content:center;
@@ -2914,7 +2915,7 @@ color:#60a5fa;
     font-weight:600;
     text-decoration:none;
     transition:.35s;
-}
+} */
 
 .cert-btn:hover{
     transform:translateY(-3px);
