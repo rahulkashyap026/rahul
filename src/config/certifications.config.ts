@@ -54,7 +54,7 @@ export const certificationsConfig = {
 
       verified: true,
 
-      url: "#",
+      
     },
 
     {
@@ -82,7 +82,7 @@ export const certificationsConfig = {
 
       verified: true,
 
-      url: "#",
+      
     },
 
     {
@@ -110,7 +110,7 @@ export const certificationsConfig = {
 
       verified: true,
 
-      url: "#",
+      
     },
 
     {
@@ -137,7 +137,7 @@ export const certificationsConfig = {
 
       verified: true,
 
-      url: "#",
+      
     },
   ],
 };
