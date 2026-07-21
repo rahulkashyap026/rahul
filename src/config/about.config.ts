@@ -32,7 +32,7 @@ export const aboutConfig = {
   // DESCRIPTION
   // =========================
   description:
-    "I am Rahul Kashyap, a passionate Digital Marketing Professional, Graphic Designer, UI/UX Designer and Frontend Web Developer. I create high-performing digital experiences that combine creativity, strategy and modern technology.",
+    "I am Rahul Kashyap, a passionate Digital Marketing Professional, Graphic Designer and Frontend Web Developer. I create high-performing digital experiences that combine creativity, strategy and modern technology.",
 
   paragraphs: [
     "I specialize in SEO, Google Ads, Meta Ads, Social Media Marketing, Graphic Design and Frontend Development.",
